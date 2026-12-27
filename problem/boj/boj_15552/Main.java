@@ -1,3 +1,5 @@
+package problem.boj.boj_15552;
+
 import java.util.*;
 import java.io.*;
 
